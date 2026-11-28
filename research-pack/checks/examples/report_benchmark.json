@@ -1,0 +1,17 @@
+[
+ {"name":"PLSR cal","N":175,"R2":0.8077,"RPD":2.52},
+ {"name":"PLSR val","N":38,"R2":0.7905,"RPD":2.51},
+ {"name":"PLSR test","N":37,"R2":0.7861,"RPD":2.19},
+ {"name":"SVR cal","N":175,"R2":0.8943,"RPD":3.14},
+ {"name":"SVR val","N":38,"R2":0.8126,"RPD":2.65},
+ {"name":"SVR test","N":37,"R2":0.7989,"RPD":2.26},
+ {"name":"RF cal","N":175,"R2":0.8470,"RPD":2.61},
+ {"name":"RF val","N":38,"R2":0.6974,"RPD":2.09},
+ {"name":"RF test","N":37,"R2":0.7186,"RPD":1.91},
+ {"name":"CNN grid test","N":37,"R2":0.8462,"RPD":2.5853},
+ {"name":"CNN random test","N":37,"R2":0.8462,"RPD":2.6368},
+ {"name":"CNN optuna test","N":37,"R2":0.8581,"RPD":2.6909},
+ {"name":"CNN frozen val","N":38,"R2":0.9204,"RPD":3.59},
+ {"name":"CNN qwen val","N":38,"R2":0.9062,"RPD":3.30},
+ {"name":"CNN qwen test","N":37,"R2":0.8669,"RPD":2.7790}
+]

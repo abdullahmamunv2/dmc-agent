@@ -1,0 +1,8 @@
+{"winner": "CNN qwen", "candidates": [
+ {"name":"CNN grid","family":"cnn","val_rmse":0.0804,"test_rmse":0.1251,"tuning_trials":null},
+ {"name":"CNN random","family":"cnn","val_rmse":0.0808,"test_rmse":0.1227,"tuning_trials":null},
+ {"name":"CNN optuna","family":"cnn","val_rmse":0.0795,"test_rmse":0.1202,"tuning_trials":10},
+ {"name":"CNN frozen","family":"cnn","val_rmse":0.0752,"test_rmse":0.1213,"tuning_trials":null},
+ {"name":"CNN qwen","family":"cnn","val_rmse":0.0817,"test_rmse":0.1164,"tuning_trials":2},
+ {"name":"PLSR","family":"plsr","val_rmse":0.1220,"test_rmse":0.1475,"plsr_max_lv":10,"tuning_trials":null}
+]}

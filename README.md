@@ -1,3 +1,10 @@
+> **Working copy.** This private repository continues from the team's
+> Agentic_DMC (`upstream`). The research setup lives in
+> [`research-pack/`](research-pack/): the question, the data, a fixed protocol,
+> the project code to call, and checks every result must pass. Start with
+> [`ANALYSIS.md`](ANALYSIS.md) for what the earlier pipeline did and did not
+> show. The 9 LLM agents below are kept as history and are retired.
+
 # Autonomous Multi-Agent Chemometric Framework
 
 **Hyperspectral Dry Matter Content (DMC) Prediction in *Agaricus bisporus* Mushrooms via Autonomous Multi-Agent AI & Local LLM Decision Arbiter**
